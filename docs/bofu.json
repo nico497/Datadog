@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Cloud monitoring, observability, and application performance management (APM) software",
   "you": "Datadog",
-  "generated": "2026-11-16T15:48:07+00:00",
+  "generated": "2026-11-23T18:06:28+00:00",
   "state_updated": "2026-10-20T02:31:19+00:00",
   "repo": "nico497/Datadog"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Datadog",
-   "tracked": 3213,
-   "considered": 2949,
+   "tracked": 3232,
+   "considered": 2967,
    "own_pricing": "https://www.datadoghq.com/pricing/",
    "hubs": [
     "https://www.datadoghq.com/customers/"
@@ -49,15 +49,15 @@
   },
   {
    "name": "New Relic",
-   "tracked": 2660,
-   "considered": 1278,
+   "tracked": 2668,
+   "considered": 1285,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Dynatrace",
-   "tracked": 3838,
-   "considered": 3034,
+   "tracked": 3865,
+   "considered": 3057,
    "own_pricing": "https://www.dynatrace.com/pricing/",
    "hubs": [
     "https://www.dynatrace.com/customers/",
@@ -67,15 +67,15 @@
   },
   {
    "name": "Splunk",
-   "tracked": 1823,
+   "tracked": 1828,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Grafana Labs",
-   "tracked": 23025,
-   "considered": 2357,
+   "tracked": 23260,
+   "considered": 2365,
    "own_pricing": "https://grafana.com/pricing/",
    "hubs": [
     "https://grafana.com/compare/"
@@ -83,15 +83,15 @@
   },
   {
    "name": "Elastic Observability",
-   "tracked": 96,
-   "considered": 96,
+   "tracked": 121,
+   "considered": 121,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Sumo Logic",
-   "tracked": 1899,
-   "considered": 1311,
+   "tracked": 1900,
+   "considered": 1312,
    "own_pricing": "https://www.sumologic.com/pricing",
    "hubs": [
     "https://www.sumologic.com/customers",
@@ -118,9 +118,9 @@
   "Lightstep"
  ],
  "excluded": {
-  "templated pages": 25124,
-  "webinars, glossary, events and category pages": 349,
-  "translated pages": 56
+  "templated pages": 25360,
+  "webinars, glossary, events and category pages": 350,
+  "translated pages": 57
  },
  "pages": [
   {
@@ -2274,6 +2274,13 @@
    "site": "Dynatrace",
    "url": "https://www.dynatrace.com/customers/mizuho-securities-asia-limited/",
    "path": "/customers/mizuho-securities-asia-limited",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/customers/monument-bank/",
+   "path": "/customers/monument-bank",
    "type": "case",
    "targets": []
   },

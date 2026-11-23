@@ -239,6 +239,54 @@
      "pages": 1572
     }
    }
+  },
+  {
+   "week": "2026-W48",
+   "date": "2026-11-23T18:02:36+00:00",
+   "sites": {
+    "Datadog": {
+     "new": 18,
+     "updated": 0,
+     "removed": 0,
+     "pages": 2965
+    },
+    "New Relic": {
+     "new": 8,
+     "updated": 9,
+     "removed": 0,
+     "pages": 1314
+    },
+    "Dynatrace": {
+     "new": 61,
+     "updated": 15,
+     "removed": 5,
+     "pages": 3109
+    },
+    "Splunk": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Grafana Labs": {
+     "new": 7,
+     "updated": 16,
+     "removed": 6,
+     "pages": 2359
+    },
+    "Elastic Observability": {
+     "new": 25,
+     "updated": 0,
+     "removed": 39,
+     "pages": 67
+    },
+    "Sumo Logic": {
+     "new": 1,
+     "updated": 3,
+     "removed": 5,
+     "pages": 1568
+    }
+   }
   }
  ]
 }
