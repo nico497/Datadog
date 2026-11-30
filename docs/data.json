@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Cloud monitoring, observability, and application performance management (APM) software",
-  "updated": "2026-11-23T18:02:36+00:00",
+  "updated": "2026-11-30T19:07:29+00:00",
   "window_days": 30,
   "repo": "nico497/Datadog",
   "first_run": false,
@@ -10,11 +10,11 @@
    "classify: Anthropic API 401: invalid x-api-key",
    "analysis: Anthropic API 401: invalid x-api-key"
   ],
-  "pending": 232,
+  "pending": 234,
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-20T02:31:19+00:00",
-  "tracking_days": 34
+  "tracking_days": 41
  },
  "types": [
   [
@@ -162,42 +162,42 @@
    "name": "Datadog",
    "site": "https://www.datadoghq.com",
    "you": true,
-   "n": 69,
-   "site_pages": 3229,
-   "n_prev": 3,
-   "refreshed": 0,
+   "n": 84,
+   "site_pages": 3251,
+   "n_prev": 16,
+   "refreshed": 1,
    "mix": {
     "compare": 0,
-    "howto": 22,
+    "howto": 20,
     "list": 0,
     "research": 1,
-    "case": 7,
+    "case": 4,
     "opinion": 1,
     "news": 11,
-    "landing": 9
+    "landing": 7
    },
    "stages": {
-    "learning": 21,
-    "comparing": 11,
-    "buying": 13,
+    "learning": 19,
+    "comparing": 9,
+    "buying": 10,
     "customers": 6
    },
    "topics": [
-    "cloud monitoring reduces mttr",
-    "modal ai observability datadog",
-    "software supply chain policy enforcement",
-    "slos, rum, synthetic monitoring",
-    "optimize ai costs with agent observability"
+    "state and local government monitoring",
+    "federal government cloud monitoring solutions",
+    "a/b testing scaling experiment protocols",
+    "datadog leader forrester wave aiops",
+    "serverless ai agents deployment optimization"
    ],
-   "unclassified": 18,
+   "unclassified": 40,
    "removed": 3,
    "removed_titles": [
     "Real user monitoring",
     "Synthetic monitoring",
     "Mobile rum"
    ],
-   "new": 69,
-   "updated": 0,
+   "new": 83,
+   "updated": 1,
    "bulk": [],
    "programmatic": [
     {
@@ -210,9 +210,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.datadoghq.com/sitemap.xml",
-   "pages": 3229,
-   "undated": 3229,
-   "new_urls": 19,
+   "pages": 3251,
+   "undated": 3251,
+   "new_urls": 22,
    "play": "Mass of how-tos and product news on AI agents, Kubernetes, RUM, security and data quality.",
    "aimed": "DevOps, platform and security engineers"
   },
@@ -220,25 +220,25 @@
    "name": "New Relic",
    "site": "https://newrelic.com",
    "you": false,
-   "n": 59,
-   "site_pages": 2650,
-   "n_prev": 35,
-   "refreshed": 35,
+   "n": 63,
+   "site_pages": 2655,
+   "n_prev": 40,
+   "refreshed": 37,
    "mix": {
     "compare": 16,
     "howto": 8,
     "list": 0,
-    "research": 2,
+    "research": 1,
     "case": 3,
     "opinion": 6,
-    "news": 15,
+    "news": 14,
     "landing": 1
    },
    "stages": {
-    "learning": 22,
+    "learning": 21,
     "comparing": 12,
     "buying": 10,
-    "customers": 7
+    "customers": 6
    },
    "topics": [
     "automating anti-pattern detection performance",
@@ -247,12 +247,13 @@
     "ai reshaping observability and operations",
     "alert fatigue reduction with observability"
    ],
-   "unclassified": 12,
-   "removed": 18,
+   "unclassified": 18,
+   "removed": 20,
    "removed_titles": [
     "New york public library nypl digital observability",
     "2025 observability forecast financial services",
     "Ocado uses new relic with micrometer to monitor complex event stream processing environment",
+    "Startups",
     "Mercadolibre",
     "Credit sense observability critical business infrastructure",
     "Workiva",
@@ -263,11 +264,10 @@
     "Marksandspencer digital retail",
     "The access group",
     "Kurt geiger core web vitals",
-    "Fintech pomelo build infrastructure",
-    "Careervillage ai monitoring nonprofit"
+    "Fintech pomelo build infrastructure"
    ],
-   "new": 24,
-   "updated": 35,
+   "new": 27,
+   "updated": 36,
    "bulk": [],
    "programmatic": [
     {
@@ -277,7 +277,7 @@
     },
     {
      "section": "press-release",
-     "pages": 370,
+     "pages": 371,
      "new": 5
     },
     {
@@ -290,9 +290,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://newrelic.com/sitemap.xml",
-   "pages": 2648,
+   "pages": 2655,
    "undated": 0,
-   "new_urls": 8,
+   "new_urls": 7,
    "play": "Refreshes old comparison and 'best tools' guides, many naming Datadog, plus AI-and-context opinion pieces.",
    "aimed": "Buyers comparing tools and pricing"
   },
@@ -300,41 +300,43 @@
    "name": "Dynatrace",
    "site": "https://www.dynatrace.com",
    "you": false,
-   "n": 174,
-   "site_pages": 3852,
-   "n_prev": 261,
-   "refreshed": 40,
+   "n": 177,
+   "site_pages": 3860,
+   "n_prev": 247,
+   "refreshed": 49,
    "mix": {
     "compare": 0,
-    "howto": 6,
-    "list": 1,
-    "research": 10,
-    "case": 13,
+    "howto": 5,
+    "list": 0,
+    "research": 7,
+    "case": 12,
     "opinion": 2,
-    "news": 24,
-    "landing": 20
+    "news": 21,
+    "landing": 21
    },
    "stages": {
-    "learning": 32,
+    "learning": 25,
     "comparing": 9,
-    "buying": 18,
-    "customers": 17
+    "buying": 19,
+    "customers": 15
    },
    "topics": [
     "azure monitoring with dynatrace",
-    "ai transforming log management",
+    "google cloud monitoring and observability",
     "perform 2027 conference training sessions",
     "unified observability roi study",
     "synthetic monitoring explained"
    ],
-   "unclassified": 98,
-   "removed": 13,
+   "unclassified": 109,
+   "removed": 15,
    "removed_titles": [
     "Dynatrace self monitoring managed",
     "Google Cloud Monitoring monitoring & observability | Dynatrace Hub",
+    "What is DevSecOps? And what you need to do it well",
     "Dynatrace hot labs india",
     "Ace services",
     "Global training days",
+    "Full visibility across every insurance journey 20057682",
     "Partner tech talk bindplane technical overview 19961266",
     "Inetum",
     "Ai powered kubernetes observability best practices in 2026",
@@ -344,8 +346,8 @@
     "Snowflake monitoring & observability | Dynatrace Hub",
     "Dynatrace + ServiceNow: Achieve autonomous operations"
    ],
-   "new": 140,
-   "updated": 34,
+   "new": 134,
+   "updated": 43,
    "bulk": [
     {
      "type": "edit",
@@ -356,23 +358,18 @@
      "type": "edit",
      "day": "2026-11-09",
      "pages": 28
-    },
-    {
-     "type": "edit",
-     "day": "2026-11-20",
-     "pages": 21
     }
    ],
    "programmatic": [
     {
      "section": "info",
-     "pages": 298,
+     "pages": 295,
      "new": 1
     },
     {
      "section": "knowledge-base",
      "pages": 181,
-     "new": 3
+     "new": 1
     },
     {
      "section": "platform",
@@ -381,17 +378,17 @@
     },
     {
      "section": "partners",
-     "pages": 113,
-     "new": 12
+     "pages": 114,
+     "new": 9
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.dynatrace.com/sitemap.xml",
-   "pages": 3850,
+   "pages": 3857,
    "undated": 18,
-   "new_urls": 27,
+   "new_urls": 10,
    "play": "Big launch waves, research, ROI proof, customer stories, and webinars for retail and healthcare.",
    "aimed": "Enterprise buyers and executives"
   },
@@ -400,7 +397,7 @@
    "site": "https://www.splunk.com",
    "you": false,
    "n": 0,
-   "site_pages": 1817,
+   "site_pages": 1819,
    "n_prev": 0,
    "refreshed": 0,
    "mix": {
@@ -421,7 +418,7 @@
    },
    "topics": [],
    "unclassified": 0,
-   "removed": 11,
+   "removed": 12,
    "removed_titles": [
     "Luna evaluation models",
     "Blueprints for success",
@@ -433,6 +430,7 @@
     "State of security in manufacturing",
     "State of security in financial services",
     "State of observability in public sector",
+    "The new rules of data management",
     "State of observability"
    ],
    "new": 0,
@@ -441,17 +439,17 @@
    "programmatic": [
     {
      "section": "en_us",
-     "pages": 1816,
-     "new": 18
+     "pages": 1819,
+     "new": 17
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.splunk.com/en_us/sitemap.xml",
-   "pages": 1816,
+   "pages": 1819,
    "undated": 0,
-   "new_urls": 5,
+   "new_urls": 3,
    "play": "No new or updated pages this period; 8 pages removed, including state-of-observability reports.",
    "aimed": "Nobody right now"
   },
@@ -459,35 +457,35 @@
    "name": "Grafana Labs",
    "site": "https://grafana.com",
    "you": false,
-   "n": 105,
-   "site_pages": 22908,
-   "n_prev": 80,
-   "refreshed": 37,
+   "n": 107,
+   "site_pages": 23019,
+   "n_prev": 94,
+   "refreshed": 47,
    "mix": {
     "compare": 10,
-    "howto": 9,
+    "howto": 7,
     "list": 0,
     "research": 4,
     "case": 4,
-    "opinion": 1,
-    "news": 23,
-    "landing": 21
+    "opinion": 2,
+    "news": 21,
+    "landing": 22
    },
    "stages": {
     "learning": 21,
-    "comparing": 9,
-    "buying": 26,
+    "comparing": 6,
+    "buying": 27,
     "customers": 16
    },
    "topics": [
+    "full-stack observability platform",
     "grafana mobile app observability",
     "adaptive metrics auto-apply modes",
     "incident response workflow with grafana irm",
-    "session replay frontend observability feature",
-    "observability survey industry trends"
+    "session replay frontend observability feature"
    ],
-   "unclassified": 38,
-   "removed": 352,
+   "unclassified": 42,
+   "removed": 388,
    "removed_titles": [
     "3894 apache",
     "25479 jmx exporter",
@@ -505,33 +503,33 @@
     "Python",
     "Ruby"
    ],
-   "new": 70,
-   "updated": 35,
+   "new": 63,
+   "updated": 44,
    "bulk": [],
    "programmatic": [
     {
      "section": "grafana",
-     "pages": 10546,
-     "new": 90
+     "pages": 10207,
+     "new": 95
     },
     {
      "section": "docs",
-     "pages": 7765,
-     "new": 533
+     "pages": 7842,
+     "new": 470
     },
     {
      "section": "whats-new",
      "pages": 819,
-     "new": 37
+     "new": 25
     },
     {
      "section": "events",
-     "pages": 699,
-     "new": 184
+     "pages": 739,
+     "new": 242
     },
     {
      "section": "security",
-     "pages": 214,
+     "pages": 215,
      "new": 23
     },
     {
@@ -542,7 +540,7 @@
     {
      "section": "webinar",
      "pages": 144,
-     "new": 2
+     "new": 0
     },
     {
      "section": "integrations",
@@ -554,9 +552,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://grafana.com/sitemap.xml",
-   "pages": 22844,
+   "pages": 22624,
    "undated": 0,
-   "new_urls": 235,
+   "new_urls": 147,
    "play": "Product news, head-to-head AI observability comparisons, and Grafana Assistant and AI agent features.",
    "aimed": "Engineers choosing open, cost-aware tooling"
   },
@@ -564,8 +562,8 @@
    "name": "Elastic Observability",
    "site": "https://www.elastic.co/observability",
    "you": false,
-   "n": 66,
-   "site_pages": 67,
+   "n": 44,
+   "site_pages": 45,
    "n_prev": 0,
    "refreshed": 0,
    "mix": {
@@ -575,21 +573,20 @@
     "research": 0,
     "case": 1,
     "opinion": 0,
-    "news": 1,
+    "news": 0,
     "landing": 0
    },
    "stages": {
     "learning": 0,
     "comparing": 1,
     "buying": 0,
-    "customers": 1
+    "customers": 0
    },
    "topics": [
-    "unified observability platform military",
-    "elastic stack 8.19.25 release"
+    "unified observability platform military"
    ],
-   "unclassified": 64,
-   "removed": 54,
+   "unclassified": 43,
+   "removed": 81,
    "removed_titles": [
     "Encryption at rest in Elastic Cloud: Bring your own key with Google Cloud",
     "Encryption at rest in Elastic Cloud: Bring your own key with Azure Key Vault",
@@ -607,7 +604,7 @@
     "Achieve operational resilience with a flexible data store",
     "Where are you on the 4-stage data maturity journey?"
    ],
-   "new": 66,
+   "new": 44,
    "updated": 0,
    "bulk": [],
    "programmatic": [],
@@ -617,7 +614,7 @@
    "url": "https://www.elastic.co/observability/blog/feed",
    "pages": 40,
    "undated": 0,
-   "new_urls": 25,
+   "new_urls": 5,
    "play": "Mostly Elastic Stack release notes, plus security and public-sector stories. Observability content is thin.",
    "aimed": "Existing Elastic users and public sector"
   },
@@ -625,41 +622,43 @@
    "name": "Sumo Logic",
    "site": "https://www.sumologic.com",
    "you": false,
-   "n": 20,
-   "site_pages": 1858,
-   "n_prev": 93,
-   "refreshed": 17,
+   "n": 27,
+   "site_pages": 1857,
+   "n_prev": 92,
+   "refreshed": 25,
    "mix": {
     "compare": 0,
-    "howto": 2,
+    "howto": 5,
     "list": 1,
     "research": 0,
     "case": 0,
     "opinion": 2,
-    "news": 12,
-    "landing": 2
+    "news": 14,
+    "landing": 3
    },
    "stages": {
-    "learning": 8,
-    "comparing": 1,
+    "learning": 10,
+    "comparing": 3,
     "buying": 4,
-    "customers": 6
+    "customers": 8
    },
    "topics": [
     "llm and ai agent observability",
-    "ai-powered security incident summarization",
-    "dojoai agents and ai features",
-    "siem best practices cloud security",
-    "dojoai security analytics platform aws"
+    "security threats response center",
+    "join operator log analysis queries",
+    "data pipelines telemetry management ai",
+    "choose ai security tools"
    ],
-   "unclassified": 1,
-   "removed": 42,
+   "unclassified": 2,
+   "removed": 44,
    "removed_titles": [
     "Customers",
     "Real user monitoring",
     "Multi cloud",
     "Security analyst faq career cybersecurity",
     "Faster smarter troubleshooting scan budgets otel",
+    "Female leaders path career success",
+    "Fedramp authorization you should know",
     "Sumo logic jump start part 2 of 2",
     "Enhancing cybersecurity defending budget",
     "Dockerizing microservices scale",
@@ -667,12 +666,10 @@
     "Devsecops bug bounties snapsecchat",
     "Deconstructing aiops",
     "Cloud siem mitre attack",
-    "Build modern soc",
-    "Cloud infrastructure security aws",
-    "Case study genesys journey to the cloud devops excellence"
+    "Build modern soc"
    ],
-   "new": 6,
-   "updated": 14,
+   "new": 5,
+   "updated": 22,
    "bulk": [],
    "programmatic": [
     {
@@ -690,7 +687,7 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.sumologic.com/sitemap_index.xml",
-   "pages": 1856,
+   "pages": 1855,
    "undated": 0,
    "new_urls": 1,
    "play": "Pushes DojoAI agents, security operations (SOC) automation, and Claude and AWS integrations.",
@@ -698,6 +695,482 @@
   }
  ],
  "pages": [
+  {
+   "site": "New Relic",
+   "url": "https://newrelic.com/blog/news/new-relic-now-october-2026-round-up",
+   "title": "New Relic Now: Trusted Context for AI Operations",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-06T00:00:00+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "news",
+   "stage": "learning",
+   "topic": "AI observability and trusted context",
+   "search": "New Relic AI observability platform",
+   "why": "Announces new AI-focused observability features and strategic product direction to establish thought leadership."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/news/blog/7-minute-workout-does-your-apache-web-server-need-love/",
+   "title": "How to tune Apache web server performance",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-19T07:01:03+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Apache web server performance tuning",
+   "search": "how to tune Apache web server performance",
+   "why": "Attracts teams managing Apache servers seeking optimization guidance and performance monitoring solutions."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/solutions/microservices-monitoring/",
+   "title": "Microservices monitoring | Microservices observability",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-02T13:24:33+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "comparing",
+   "topic": "Microservices monitoring and observability",
+   "search": "microservices monitoring observability platform",
+   "why": "Showcases Dynatrace's microservices capabilities against competitors to convert research-stage buyers into demos."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/technologies/azure-monitoring/",
+   "title": "Azure monitoring | Azure observability",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-06T11:38:15+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Azure monitoring observability platform",
+   "search": "Azure monitoring observability Dynatrace",
+   "why": "Promotes Azure Native service to buyers ready to monitor cloud environments."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/technologies/google-cloud-monitoring/",
+   "title": "Google Cloud monitoring | Google Cloud observability",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-22T16:41:50+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Google Cloud monitoring and observability",
+   "search": "Google Cloud monitoring observability platform",
+   "why": "Drives GCP buyers to Dynatrace via marketplace integration and demo requests."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/resources/retail-in-real-time-webinar-series-20033620/",
+   "title": "Retail in Real Time Webinar Series",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-16T21:36:53+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "learning",
+   "topic": "Retail observability webinar series",
+   "search": "retail observability webinar series",
+   "why": "Educates retailers on using observability to improve customer experience and protect revenue."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/es-la/technologies/google-cloud-monitoring/",
+   "title": "Monitoreo de Google Cloud | Observabilidad de Google Cloud",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-22T16:41:50+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Google Cloud monitoring and observability",
+   "search": "Google Cloud monitoring and observability",
+   "why": "Promote Dynatrace's native integration with Google Cloud to buyers evaluating solutions."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/blog/automatically-discover-and-remediate-root-causes-with-grafana-assistant-investigations/",
+   "title": "Automatically discover and remediate root causes with Grafana Assistant Investigations | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-06-09T00:00:00+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "Grafana Assistant Investigations root cause",
+   "search": "Grafana Assistant Investigations root cause detection",
+   "why": "Showcases newly GA feature to existing Grafana customers seeking automation capabilities."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/products/cloud/",
+   "title": "Grafana Cloud | AI-Powered Full-Stack Observability | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Full-stack observability platform",
+   "search": "full-stack observability platform cloud",
+   "why": "Converts prospects into Grafana Cloud users with AI benefits and cost efficiency proof."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/workshops/",
+   "title": "Hands-on Workshops | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "learning",
+   "topic": "Hands-on observability workshops",
+   "search": "Grafana workshops observability training",
+   "why": "Builds community and teaches users hands-on Grafana and LGTM stack skills."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/solutions/security/response-center",
+   "title": "Security response center",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-22T00:00:00+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "Security threats response center",
+   "search": "security alerts vulnerabilities monitoring",
+   "why": "Keeps customers informed about threats and Sumo Logic's security posture and response."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/using-the-join-operator",
+   "title": "Join operator and Query Agent for smarter log analysis",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-04-22T20:40:33+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Join operator log analysis queries",
+   "search": "how to use join operator log analysis",
+   "why": "Teaches users how to use Sumo Logic's join operator with Query Agent for advanced log queries."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/intelligent-data-pipelines-telemetry-management",
+   "title": "Tame the data chaos with Sumo Logic’s Data Pipelines",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-09-21T12:32:30+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "landing",
+   "stage": "comparing",
+   "topic": "Data pipelines telemetry management AI",
+   "search": "data pipelines telemetry management cost",
+   "why": "Positions Data Pipelines as solution to data volume and cost problems competitors face."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/choose-ai-security-tools-reduce-false-positives",
+   "title": "How to choose AI security tools that actually reduce false positives",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2025-12-11T17:51:57+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "howto",
+   "stage": "comparing",
+   "topic": "Choose AI security tools",
+   "search": "how to choose AI security tools reduce false positives",
+   "why": "Helps buyers evaluate security AI vendors against decision criteria that favor transparent, integrated solutions."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/ai-soc-vs-white-box-ai-why-black-boxes-fail-in-real-world",
+   "title": "AI SOC vs. white box AI: Why black boxes fail in the real world",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-05-07T20:58:46+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "White box vs black box AI",
+   "search": "black box AI vs white box AI transparency",
+   "why": "Establishes Sumo Logic as thought leader on trustworthy AI for security operations."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/ai-soc-intelligent-security-for-modern-threats",
+   "title": "The AI SOC explained: Intelligent security for modern threats",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-08-26T20:01:18+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "AI SOC intelligent security operations",
+   "search": "what is an AI SOC security operations",
+   "why": "Educates early-stage security teams about AI-driven SOC transformation and modern threat detection approaches."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/sumo-logic-ai-ml-apps-governance",
+   "title": "Balance AI innovation and governance with Sumo Logic AI and ML apps",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-06-10T18:46:51+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "AI governance and LLM monitoring",
+   "search": "AI governance LLM monitoring compliance",
+   "why": "Positions Sumo Logic as thought leader in balancing AI innovation with enterprise security needs."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/blog/how-to-buy-your-first-siem",
+   "title": "So you’re buying your first SIEM… here’s how not to suck at it",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2025-07-16T21:36:47+00:00",
+   "first_seen": "2026-10-20T02:31:19+00:00",
+   "type": "howto",
+   "stage": "buying",
+   "topic": "How to buy your first SIEM",
+   "search": "how to buy first SIEM solution",
+   "why": "Guides security buyers through SIEM selection to position Sumo Logic as knowledgeable partner."
+  },
+  {
+   "site": "New Relic",
+   "url": "https://newrelic.com/blog/observability/datadog-vs-dynatrace",
+   "title": "Datadog vs. Dynatrace: An Honest Comparison for Cloud-Native Teams (2026)",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-22T00:00:00+00:00",
+   "first_seen": "2026-10-26T12:58:25+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Datadog vs Dynatrace monitoring",
+   "search": "Datadog vs Dynatrace comparison",
+   "why": "Catches buyers comparing two rivals and positions New Relic as superior alternative."
+  },
+  {
+   "site": "New Relic",
+   "url": "https://newrelic.com/blog/security/black-october-cves-new-relic",
+   "title": "Track your Black October vulnerabilities from visibility to validated patch",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-28T00:00:00+00:00",
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "howto",
+   "stage": "buying",
+   "topic": "Track vulnerabilities with observability",
+   "search": "Black October vulnerabilities PHP2Shell Node2Shell",
+   "why": "Helps security-conscious buyers see how New Relic solves urgent patching visibility problems."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/news/blog/whats-new-in-dynatrace-saas-version-1-348/",
+   "title": "What's new in Dynatrace SaaS 1.348",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-09-09T00:00:00+00:00",
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "Dynatrace SaaS 1.348 release notes",
+   "search": "Dynatrace SaaS 1.348 new features",
+   "why": "Informs existing users about latest product updates and new capabilities."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/news/blog/oneagent-release-notes-version-1-347/",
+   "title": "What's new in Dynatrace OneAgent 1.347",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-10-01T00:00:00+00:00",
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "OneAgent version 1.347 release notes",
+   "search": "Dynatrace OneAgent 1.347 release notes",
+   "why": "Informs existing OneAgent users of new features and bug fixes."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/analyst-reports/idc-business-value-report-2026/",
+   "title": "The Business Value of Grafana AI | IDC White Paper | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "research",
+   "stage": "buying",
+   "topic": "Grafana AI business value",
+   "search": "Grafana AI ROI business value",
+   "why": "Demonstrates measurable ROI to convince buyers that Grafana AI justifies investment."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/solutions/opentelemetry/",
+   "title": "Opentelemetry",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "learning",
+   "topic": "OpenTelemetry observability monitoring",
+   "search": "opentelemetry monitoring observability",
+   "why": "Educates prospects on OpenTelemetry standards and Grafana's observability capabilities."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/products/cloud/ai-assistant/",
+   "title": "Grafana Assistant | AI-Powered Observability in Grafana Cloud | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "AI-powered observability assistant platform",
+   "search": "AI observability assistant root cause analysis",
+   "why": "Converts prospects by showcasing AI features that simplify monitoring for all skill levels."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/products/cloud/ai-observability/",
+   "title": "Ai observability",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "learning",
+   "topic": "AI observability monitoring",
+   "search": "AI observability platform",
+   "why": "Introduces Grafana's AI observability product to prospects exploring intelligent monitoring solutions."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/products/cloud/investigations/",
+   "title": "Grafana Cloud Investigations: faster incident response | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "AI-powered incident investigation and root cause analysis",
+   "search": "incident response root cause analysis AI",
+   "why": "Showcases core product feature to help buyers choose Grafana for faster incident resolution."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/products/cloud/cost-management-optimization/",
+   "title": "Cost Management and Optimization | Grafana Cloud | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Cost management and optimization",
+   "search": "observability cost management tools",
+   "why": "Showcases cost control features to convert buyers evaluating observability platforms."
+  },
+  {
+   "site": "Sumo Logic",
+   "url": "https://www.sumologic.com/solutions/data-pipelines",
+   "title": "Data pipelines | AI-powered data pipeline management",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-09-21T12:33:32+00:00",
+   "first_seen": "2026-11-02T15:46:15+00:00",
+   "type": "landing",
+   "stage": "comparing",
+   "topic": "AI-powered data pipeline management",
+   "search": "data pipeline management tools",
+   "why": "Showcases Sumo Logic's data pipelines feature to buyers evaluating solutions for cost control."
+  },
+  {
+   "site": "Datadog",
+   "url": "https://www.datadoghq.com/blog/runtime-security-for-ai-agents/",
+   "title": "Agents make decisions at runtimeâyour security controls should too | Datadog",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-02T00:00:00+00:00",
+   "first_seen": "2026-11-09T16:13:37+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "Runtime security for AI agents",
+   "search": "secure AI agents runtime threats",
+   "why": "Positions Datadog as thought leader in emerging AI agent security risks."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/news/blog/dynatrace-managed-release-notes-version-1-350/",
+   "title": "What's new in Dynatrace Managed 1.350",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-05T00:00:00+00:00",
+   "first_seen": "2026-11-09T16:13:37+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "Dynatrace Managed 1.350 release notes",
+   "search": "Dynatrace Managed 1.350 new features",
+   "why": "Informs existing customers about platform updates and new capabilities."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/resources/master-realtime-payments-avoid-penalties-prove-reliability-sla-evidence-20144051/",
+   "title": "Master Real-Time Payments: Avoid Penalties, Prove Reliability, SLA Evidence",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-04T14:51:40+00:00",
+   "first_seen": "2026-11-09T16:13:37+00:00",
+   "type": "news",
+   "stage": "learning",
+   "topic": "Real-time payments SLA monitoring",
+   "search": "real-time payments SLA monitoring compliance",
+   "why": "Positions Dynatrace as expert in mission-critical payment systems compliance."
+  },
+  {
+   "site": "Grafana Labs",
+   "url": "https://grafana.com/blog/whats-new-with-grafana-variables-less-clutter-easier-reuse-across-dashboards-and-more/",
+   "title": "What’s new with Grafana variables: less clutter, easier reuse across dashboards, and more  | Grafana Labs",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-05T00:00:00+00:00",
+   "first_seen": "2026-11-09T16:13:37+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "Grafana variables dashboard management",
+   "search": "Grafana variables section-level cross-dashboard",
+   "why": "Announces new product features to existing Grafana users to increase feature adoption."
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/news/blog/state-of-observability-report-2026-key-insights/",
+   "title": "AI ambition is outpacing operational proof, Dynatrace research finds",
+   "date": "2026-11-30T19:07:29+00:00",
+   "kind": "updated",
+   "published": "2026-11-10T13:56:04+00:00",
+   "first_seen": "2026-11-16T15:42:03+00:00",
+   "type": "research",
+   "stage": "learning",
+   "topic": "AI observability execution gaps",
+   "search": "state of observability 2026 AI agents",
+   "why": "Establishes thought leadership on AI observability trends and positions Dynatrace as research authority."
+  },
   {
    "site": "New Relic",
    "url": "https://newrelic.com/blog/apm/automating-anti-pattern-detection",
@@ -711,20 +1184,6 @@
    "topic": "Automating anti-pattern detection performance",
    "search": "how to detect performance anti-patterns automatically",
    "why": "Educates engineers on hidden performance issues and New Relic's detection solution."
-  },
-  {
-   "site": "New Relic",
-   "url": "https://newrelic.com/blog/observability/operational-understanding-autonomous-operations",
-   "title": "Creating Operational Understanding for Autonomous Operations",
-   "date": "2026-11-23T18:02:36+00:00",
-   "kind": "updated",
-   "published": "2026-09-29T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Operational understanding autonomous operations",
-   "search": "operational understanding autonomous operations observability",
-   "why": "Positions New Relic Compound Alerts as solving a key industry challenge for early-stage buyers."
   },
   {
    "site": "New Relic",
@@ -767,20 +1226,6 @@
    "topic": "Observability for US Government agencies",
    "search": "FedRAMP observability US government",
    "why": "Converts government agencies seeking compliant cloud monitoring into trials."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/solutions/microservices-monitoring/",
-   "title": "Microservices monitoring | Microservices observability",
-   "date": "2026-11-23T18:02:36+00:00",
-   "kind": "updated",
-   "published": "2026-11-02T13:24:33+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Microservices monitoring and observability",
-   "search": "microservices monitoring observability platform",
-   "why": "Showcases Dynatrace's microservices capabilities against competitors to convert research-stage buyers into demos."
   },
   {
    "site": "Dynatrace",
@@ -851,20 +1296,6 @@
    "topic": "Grafana Assistant infrastructure learning",
    "search": "AI assistant for incident response monitoring",
    "why": "Demonstrates Grafana Assistant's unique pre-learning capability to differentiate from generic AI tools."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/workshops/",
-   "title": "Hands-on Workshops | Grafana Labs",
-   "date": "2026-11-23T18:02:36+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Hands-on observability workshops",
-   "search": "Grafana workshops observability training",
-   "why": "Builds community and teaches users hands-on Grafana and LGTM stack skills."
   },
   {
    "site": "Sumo Logic",
@@ -1106,20 +1537,6 @@
   },
   {
    "site": "New Relic",
-   "url": "https://newrelic.com/blog/log/centralized-log-management",
-   "title": "Centralized Log Management: A Comprehensive Guide for Engineers",
-   "date": "2026-11-16T15:42:03+00:00",
-   "kind": "updated",
-   "published": "2026-09-17T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Centralized log management for engineers",
-   "search": "centralized log management guide",
-   "why": "Educates engineers on CLM benefits and implementation to build awareness of New Relic's log management capabilities."
-  },
-  {
-   "site": "New Relic",
    "url": "https://newrelic.com/blog/news/introducing-ai-observability-for-opentelemetry",
    "title": "Introducing AI Observability for OpenTelemetry",
    "date": "2026-11-16T15:42:03+00:00",
@@ -1201,20 +1618,6 @@
    "topic": "Synthetic monitoring explained",
    "search": "what is synthetic monitoring",
    "why": "Establishes Dynatrace as authority; captures early-stage research on monitoring technology."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/resources/retail-in-real-time-webinar-series-20033620/",
-   "title": "Retail in Real Time Webinar Series",
-   "date": "2026-11-16T15:42:03+00:00",
-   "kind": "updated",
-   "published": "2026-10-16T21:36:53+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Retail observability webinar series",
-   "search": "retail observability webinar series",
-   "why": "Educates retailers on using observability to improve customer experience and protect revenue."
   },
   {
    "site": "Grafana Labs",
@@ -1386,20 +1789,6 @@
   },
   {
    "site": "New Relic",
-   "url": "https://newrelic.com/blog/observability/datadog-vs-dynatrace",
-   "title": "Datadog vs. Dynatrace: An Honest Comparison for Cloud-Native Teams (2026)",
-   "date": "2026-11-16T15:42:03+00:00",
-   "kind": "updated",
-   "published": "2026-10-22T00:00:00+00:00",
-   "first_seen": "2026-10-26T12:58:25+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Datadog vs Dynatrace monitoring",
-   "search": "Datadog vs Dynatrace comparison",
-   "why": "Catches buyers comparing two rivals and positions New Relic as superior alternative."
-  },
-  {
-   "site": "New Relic",
    "url": "https://newrelic.com/blog/observability/platform-engineering-tools",
    "title": "Platform Engineering Tools: A Buyer's Guide to the Internal Developer Platform Stack",
    "date": "2026-11-16T15:42:03+00:00",
@@ -1453,20 +1842,6 @@
    "topic": "CrowdStrike Dynatrace integration",
    "search": "CrowdStrike Dynatrace integration",
    "why": "Showcases partnership integration to buyers evaluating security-observability stacks together."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/solutions/data-pipelines",
-   "title": "Data pipelines | AI-powered data pipeline management",
-   "date": "2026-11-16T15:42:03+00:00",
-   "kind": "updated",
-   "published": "2026-09-21T12:33:32+00:00",
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "AI-powered data pipeline management",
-   "search": "data pipeline management tools",
-   "why": "Showcases Sumo Logic's data pipelines feature to buyers evaluating solutions for cost control."
   },
   {
    "site": "Dynatrace",
@@ -1761,20 +2136,6 @@
    "topic": "AI observability in healthcare",
    "search": "AI observability healthcare governance",
    "why": "Establishes Dynatrace as thought leader on AI governance and observability risks in healthcare."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/news/blog/state-of-observability-report-2026-key-insights/",
-   "title": "AI ambition is outpacing operational proof, Dynatrace research finds",
-   "date": "2026-11-16T15:42:03+00:00",
-   "kind": "new",
-   "published": "2026-11-10T13:56:04+00:00",
-   "first_seen": "2026-11-16T15:42:03+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "AI observability execution gaps",
-   "search": "state of observability 2026 AI agents",
-   "why": "Establishes thought leadership on AI observability trends and positions Dynatrace as research authority."
   },
   {
    "site": "Dynatrace",
@@ -2114,20 +2475,6 @@
   },
   {
    "site": "New Relic",
-   "url": "https://newrelic.com/blog/news/new-relic-now-october-2026-round-up",
-   "title": "New Relic Now: Trusted Context for AI Operations",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "updated",
-   "published": "2026-10-06T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "AI observability and trusted context",
-   "search": "New Relic AI observability platform",
-   "why": "Announces new AI-focused observability features and strategic product direction to establish thought leadership."
-  },
-  {
-   "site": "New Relic",
    "url": "https://newrelic.com/blog/ai/models-commoditize-context-compounds",
    "title": "Models Commoditize. Context Compounds",
    "date": "2026-11-09T16:13:37+00:00",
@@ -2195,20 +2542,6 @@
    "topic": "Unified observability ROI study",
    "search": "observability ROI metrics benefits",
    "why": "Demonstrates quantified business value to justify observability investments to finance and executive stakeholders."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/news/blog/7-minute-workout-does-your-apache-web-server-need-love/",
-   "title": "How to tune Apache web server performance",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "updated",
-   "published": "2026-10-19T07:01:03+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Apache web server performance tuning",
-   "search": "how to tune Apache web server performance",
-   "why": "Attracts teams managing Apache servers seeking optimization guidance and performance monitoring solutions."
   },
   {
    "site": "Dynatrace",
@@ -2366,20 +2699,6 @@
   },
   {
    "site": "Grafana Labs",
-   "url": "https://grafana.com/products/cloud/ai-assistant/",
-   "title": "Grafana Assistant | AI-Powered Observability in Grafana Cloud | Grafana Labs",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI-powered observability assistant platform",
-   "search": "AI observability assistant root cause analysis",
-   "why": "Converts prospects by showcasing AI features that simplify monitoring for all skill levels."
-  },
-  {
-   "site": "Grafana Labs",
    "url": "https://grafana.com/products/cloud/data-correlation-root-cause-analysis-knowledge-graph/",
    "title": "Knowledge Graph in Grafana Cloud | Data Correlation and Root Cause Analysis | Grafana Labs",
    "date": "2026-11-09T16:13:37+00:00",
@@ -2391,20 +2710,6 @@
    "topic": "Knowledge Graph root cause analysis",
    "search": "root cause analysis tool",
    "why": "Showcases Knowledge Graph feature to buyers evaluating cloud monitoring solutions."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/products/cloud/ai-observability/",
-   "title": "Ai observability",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "AI observability monitoring",
-   "search": "AI observability platform",
-   "why": "Introduces Grafana's AI observability product to prospects exploring intelligent monitoring solutions."
   },
   {
    "site": "Datadog",
@@ -2419,20 +2724,6 @@
    "topic": "On-premises observability financial services hybrid",
    "search": "observability financial services hybrid infrastructure",
    "why": "Educates financial services buyers on hybrid monitoring needs and Datadog's solutions."
-  },
-  {
-   "site": "Datadog",
-   "url": "https://www.datadoghq.com/blog/runtime-security-for-ai-agents/",
-   "title": "Agents make decisions at runtimeâyour security controls should too | Datadog",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "new",
-   "published": "2026-11-02T00:00:00+00:00",
-   "first_seen": "2026-11-09T16:13:37+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Runtime security for AI agents",
-   "search": "secure AI agents runtime threats",
-   "why": "Positions Datadog as thought leader in emerging AI agent security risks."
   },
   {
    "site": "Datadog",
@@ -2744,20 +3035,6 @@
   },
   {
    "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/news/blog/dynatrace-managed-release-notes-version-1-350/",
-   "title": "What's new in Dynatrace Managed 1.350",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "new",
-   "published": "2026-11-05T00:00:00+00:00",
-   "first_seen": "2026-11-09T16:13:37+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Dynatrace Managed 1.350 release notes",
-   "search": "Dynatrace Managed 1.350 new features",
-   "why": "Informs existing customers about platform updates and new capabilities."
-  },
-  {
-   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/resources/operational-complexity-in-manufacturing-20171326/",
    "title": "Operational Complexity in Manufacturing | Dynatrace",
    "date": "2026-11-09T16:13:37+00:00",
@@ -2797,34 +3074,6 @@
    "topic": "Observability on Microsoft Azure",
    "search": "observability monitoring Microsoft Azure",
    "why": "Captures cloud operations teams learning about Azure observability solutions."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/resources/master-realtime-payments-avoid-penalties-prove-reliability-sla-evidence-20144051/",
-   "title": "Master Real-Time Payments: Avoid Penalties, Prove Reliability, SLA Evidence",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "new",
-   "published": "2026-11-04T14:51:40+00:00",
-   "first_seen": "2026-11-09T16:13:37+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "Real-time payments SLA monitoring",
-   "search": "real-time payments SLA monitoring compliance",
-   "why": "Positions Dynatrace as expert in mission-critical payment systems compliance."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/blog/whats-new-with-grafana-variables-less-clutter-easier-reuse-across-dashboards-and-more/",
-   "title": "What’s new with Grafana variables: less clutter, easier reuse across dashboards, and more  | Grafana Labs",
-   "date": "2026-11-09T16:13:37+00:00",
-   "kind": "new",
-   "published": "2026-11-05T00:00:00+00:00",
-   "first_seen": "2026-11-09T16:13:37+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Grafana variables dashboard management",
-   "search": "Grafana variables section-level cross-dashboard",
-   "why": "Announces new product features to existing Grafana users to increase feature adoption."
   },
   {
    "site": "Grafana Labs",
@@ -2993,20 +3242,6 @@
    "topic": "Enterprise observability platform",
    "search": "enterprise monitoring observability solution",
    "why": "Shows how New Relic's platform solves enterprise-scale problems with case studies and pricing."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/technologies/azure-monitoring/",
-   "title": "Azure monitoring | Azure observability",
-   "date": "2026-11-06T11:38:15+00:00",
-   "kind": "new",
-   "published": "2026-11-06T11:38:15+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Azure monitoring observability platform",
-   "search": "Azure monitoring observability Dynatrace",
-   "why": "Promotes Azure Native service to buyers ready to monitor cloud environments."
   },
   {
    "site": "Dynatrace",
@@ -3402,20 +3637,6 @@
   },
   {
    "site": "New Relic",
-   "url": "https://newrelic.com/blog/security/black-october-cves-new-relic",
-   "title": "Track your Black October vulnerabilities from visibility to validated patch",
-   "date": "2026-11-02T15:46:15+00:00",
-   "kind": "new",
-   "published": "2026-10-28T00:00:00+00:00",
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Track vulnerabilities with observability",
-   "search": "Black October vulnerabilities PHP2Shell Node2Shell",
-   "why": "Helps security-conscious buyers see how New Relic solves urgent patching visibility problems."
-  },
-  {
-   "site": "New Relic",
    "url": "https://newrelic.com/blog/news/optimize-your-nrql-with-macros",
    "title": "Optimize your NRQL with Macros!",
    "date": "2026-11-02T15:46:15+00:00",
@@ -3626,20 +3847,6 @@
   },
   {
    "site": "Grafana Labs",
-   "url": "https://grafana.com/analyst-reports/idc-business-value-report-2026/",
-   "title": "The Business Value of Grafana AI | IDC White Paper | Grafana Labs",
-   "date": "2026-11-02T15:46:15+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "research",
-   "stage": "buying",
-   "topic": "Grafana AI business value",
-   "search": "Grafana AI ROI business value",
-   "why": "Demonstrates measurable ROI to convince buyers that Grafana AI justifies investment."
-  },
-  {
-   "site": "Grafana Labs",
    "url": "https://grafana.com/compare/grafana-vs-pagerduty/",
    "title": "Grafana Cloud vs. PagerDuty: On-Call Alerting & IRM | Grafana Labs",
    "date": "2026-11-02T15:46:15+00:00",
@@ -3710,20 +3917,6 @@
   },
   {
    "site": "Grafana Labs",
-   "url": "https://grafana.com/solutions/opentelemetry/",
-   "title": "Opentelemetry",
-   "date": "2026-11-02T15:46:15+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "OpenTelemetry observability monitoring",
-   "search": "opentelemetry monitoring observability",
-   "why": "Educates prospects on OpenTelemetry standards and Grafana's observability capabilities."
-  },
-  {
-   "site": "Grafana Labs",
    "url": "https://grafana.com/whats-next/2026-10-27-the-plugin-frontend-sandbox-is-now-deprecated-and-will-be-removed-in-grafana-v134/",
    "title": "The Plugin Frontend Sandbox is now deprecated and will be removed in Grafana v13.4 | Grafana Labs",
    "date": "2026-11-02T15:46:15+00:00",
@@ -3749,20 +3942,6 @@
    "topic": "Agent observability monitoring",
    "search": "agent observability cloud monitoring",
    "why": "Educates prospects on Grafana's observability agent capabilities for cloud monitoring."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/products/cloud/investigations/",
-   "title": "Grafana Cloud Investigations: faster incident response | Grafana Labs",
-   "date": "2026-11-02T15:46:15+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI-powered incident investigation and root cause analysis",
-   "search": "incident response root cause analysis AI",
-   "why": "Showcases core product feature to help buyers choose Grafana for faster incident resolution."
   },
   {
    "site": "Grafana Labs",
@@ -3833,20 +4012,6 @@
    "topic": "Performance and load testing platform",
    "search": "performance load testing cloud k6",
    "why": "Demonstrates k6 capabilities to buyers evaluating performance testing solutions."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/products/cloud/cost-management-optimization/",
-   "title": "Cost Management and Optimization | Grafana Cloud | Grafana Labs",
-   "date": "2026-11-02T15:46:15+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Cost management and optimization",
-   "search": "observability cost management tools",
-   "why": "Showcases cost control features to convert buyers evaluating observability platforms."
   },
   {
    "site": "Grafana Labs",
@@ -3945,20 +4110,6 @@
    "topic": "Security alerts and vulnerability index",
    "search": "security alerts vulnerabilities CVE",
    "why": "Builds authority on critical security issues affecting cloud infrastructure."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/news/blog/whats-new-in-dynatrace-saas-version-1-348/",
-   "title": "What's new in Dynatrace SaaS 1.348",
-   "date": "2026-10-30T00:00:00+00:00",
-   "kind": "updated",
-   "published": "2026-09-09T00:00:00+00:00",
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Dynatrace SaaS 1.348 release notes",
-   "search": "Dynatrace SaaS 1.348 new features",
-   "why": "Informs existing users about latest product updates and new capabilities."
   },
   {
    "site": "Datadog",
@@ -4368,20 +4519,6 @@
   },
   {
    "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/news/blog/oneagent-release-notes-version-1-347/",
-   "title": "What's new in Dynatrace OneAgent 1.347",
-   "date": "2026-10-26T00:00:00+00:00",
-   "kind": "updated",
-   "published": "2026-10-01T00:00:00+00:00",
-   "first_seen": "2026-11-02T15:46:15+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "OneAgent version 1.347 release notes",
-   "search": "Dynatrace OneAgent 1.347 release notes",
-   "why": "Informs existing OneAgent users of new features and bug fixes."
-  },
-  {
-   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/news/blog/cve-2025-55182-react2shell-critical-vulnerability-what-it-is-and-what-to-do/",
    "title": "CVE-2025-55182: React2Shell Critical Vulnerability — what it is and what to do",
    "date": "2026-10-23T13:47:23+00:00",
@@ -4421,34 +4558,6 @@
    "topic": "OpenTelemetry monitoring and observability",
    "search": "OpenTelemetry monitoring platform",
    "why": "Shows New Relic's OpenTelemetry capabilities to engineers evaluating monitoring solutions."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/technologies/google-cloud-monitoring/",
-   "title": "Google Cloud monitoring | Google Cloud observability",
-   "date": "2026-10-22T16:41:50+00:00",
-   "kind": "new",
-   "published": "2026-10-22T16:41:50+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Google Cloud monitoring and observability",
-   "search": "Google Cloud monitoring observability platform",
-   "why": "Drives GCP buyers to Dynatrace via marketplace integration and demo requests."
-  },
-  {
-   "site": "Dynatrace",
-   "url": "https://www.dynatrace.com/es-la/technologies/google-cloud-monitoring/",
-   "title": "Monitoreo de Google Cloud | Observabilidad de Google Cloud",
-   "date": "2026-10-22T16:41:50+00:00",
-   "kind": "new",
-   "published": "2026-10-22T16:41:50+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Google Cloud monitoring and observability",
-   "search": "Google Cloud monitoring and observability",
-   "why": "Promote Dynatrace's native integration with Google Cloud to buyers evaluating solutions."
   },
   {
    "site": "Dynatrace",
@@ -4508,20 +4617,6 @@
   },
   {
    "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/solutions/security/response-center",
-   "title": "Security response center",
-   "date": "2026-10-22T00:00:00+00:00",
-   "kind": "new",
-   "published": "2026-10-22T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Security threats response center",
-   "search": "security alerts vulnerabilities monitoring",
-   "why": "Keeps customers informed about threats and Sumo Logic's security posture and response."
-  },
-  {
-   "site": "Sumo Logic",
    "url": "https://www.sumologic.com/newsroom/sumo-logic-extends-soc-analyst-agent-to-recommend-remediation-actions-accelerating-enhancing-threat-detection-investigation-response",
    "title": "Sumo Logic Extends SOC Analyst Agent to Recommend Remediation Actions, Accelerating and Enhancing Threat Detection, Investigation, and Response",
    "date": "2026-10-21T19:35:16+00:00",
@@ -4578,20 +4673,6 @@
   },
   {
    "site": "Grafana Labs",
-   "url": "https://grafana.com/products/cloud/",
-   "title": "Grafana Cloud | AI-Powered Full-Stack Observability | Grafana Labs",
-   "date": "2026-10-21T01:57:53+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Full-stack observability platform",
-   "search": "full-stack observability platform cloud",
-   "why": "Converts prospects into Grafana Cloud users with AI benefits and cost efficiency proof."
-  },
-  {
-   "site": "Grafana Labs",
    "url": "https://grafana.com/blog/taylor-swift-grafanas-version-how-to-track-and-visualize-data-related-to-pop-s-biggest-superstar/",
    "title": "Taylor Swift (Grafana’s Version): How to track and visualize data related to pop’s biggest superstar | Grafana Labs",
    "date": "2026-10-20T21:04:14+00:00",
@@ -4631,20 +4712,6 @@
    "topic": "Proactive threat hunting security analytics",
    "search": "proactive threat hunting best practices",
    "why": "Educates readers on threat hunting benefits and positions SIEM as essential for advanced security practices."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/using-the-join-operator",
-   "title": "Join operator and Query Agent for smarter log analysis",
-   "date": "2026-10-19T18:31:24+00:00",
-   "kind": "bulk",
-   "published": "2026-04-22T20:40:33+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Join operator log analysis queries",
-   "search": "how to use join operator log analysis",
-   "why": "Teaches users how to use Sumo Logic's join operator with Query Agent for advanced log queries."
   },
   {
    "site": "Sumo Logic",
@@ -4774,20 +4841,6 @@
   },
   {
    "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/intelligent-data-pipelines-telemetry-management",
-   "title": "Tame the data chaos with Sumo Logic’s Data Pipelines",
-   "date": "2026-10-19T18:10:23+00:00",
-   "kind": "bulk",
-   "published": "2026-09-21T12:32:30+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Data pipelines telemetry management AI",
-   "search": "data pipelines telemetry management cost",
-   "why": "Positions Data Pipelines as solution to data volume and cost problems competitors face."
-  },
-  {
-   "site": "Sumo Logic",
    "url": "https://www.sumologic.com/blog/llm-observability-monitor-ai",
    "title": "LLM Observability: Using AI to monitor systems and AI usage",
    "date": "2026-10-19T18:10:12+00:00",
@@ -4816,20 +4869,6 @@
   },
   {
    "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/choose-ai-security-tools-reduce-false-positives",
-   "title": "How to choose AI security tools that actually reduce false positives",
-   "date": "2026-10-19T17:49:31+00:00",
-   "kind": "bulk",
-   "published": "2025-12-11T17:51:57+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Choose AI security tools",
-   "search": "how to choose AI security tools reduce false positives",
-   "why": "Helps buyers evaluate security AI vendors against decision criteria that favor transparent, integrated solutions."
-  },
-  {
-   "site": "Sumo Logic",
    "url": "https://www.sumologic.com/blog/dojo-ai-agentic-security-cloud-operations",
    "title": "DojoAI: Agentic security and cloud operations powered by AI-ready telemetry",
    "date": "2026-10-19T17:45:44+00:00",
@@ -4855,34 +4894,6 @@
    "topic": "AI observability for governance and scaling",
    "search": "AI observability monitoring infrastructure",
    "why": "Positions Dynatrace as expert on emerging AI monitoring needs ahead of market demand."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/ai-soc-vs-white-box-ai-why-black-boxes-fail-in-real-world",
-   "title": "AI SOC vs. white box AI: Why black boxes fail in the real world",
-   "date": "2026-10-19T17:37:45+00:00",
-   "kind": "bulk",
-   "published": "2026-05-07T20:58:46+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "White box vs black box AI",
-   "search": "black box AI vs white box AI transparency",
-   "why": "Establishes Sumo Logic as thought leader on trustworthy AI for security operations."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/ai-soc-intelligent-security-for-modern-threats",
-   "title": "The AI SOC explained: Intelligent security for modern threats",
-   "date": "2026-10-19T17:36:54+00:00",
-   "kind": "bulk",
-   "published": "2026-08-26T20:01:18+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "AI SOC intelligent security operations",
-   "search": "what is an AI SOC security operations",
-   "why": "Educates early-stage security teams about AI-driven SOC transformation and modern threat detection approaches."
   },
   {
    "site": "Sumo Logic",
@@ -5197,7 +5208,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-site-reliability-engineering/",
    "title": "What is SRE (site reliability engineering)? And what do site reliability engineers do?",
    "date": "2026-10-16T18:40:31+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T18:40:31+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5211,7 +5222,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-shift-left-and-what-is-shift-right/",
    "title": "Shift left vs shift right: A DevOps mystery solved",
    "date": "2026-10-16T18:39:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T18:39:45+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5225,7 +5236,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-opentelemetry/",
    "title": "What is OpenTelemetry?  An open-source standard for logs, metrics, and traces",
    "date": "2026-10-16T18:39:10+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T18:39:10+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5239,7 +5250,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-observability-2/",
    "title": "What is observability? Not just logs, metrics and traces",
    "date": "2026-10-16T18:37:10+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T18:37:10+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5253,7 +5264,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-devops/",
    "title": "What is DevOps? Unpacking the purpose and importance of an IT cultural revolution",
    "date": "2026-10-16T18:36:03+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T18:36:03+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5281,7 +5292,7 @@
    "url": "https://www.dynatrace.com/news/blog/what-is-apm/",
    "title": "What is APM? Application performance monitoring in a cloud-native world",
    "date": "2026-10-16T16:32:29+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T16:32:29+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "howto",
@@ -5295,7 +5306,7 @@
    "url": "https://www.dynatrace.com/resources/retail-in-real-time-peak-trading-preparation-20114043/",
    "title": "Retail in Real Time - Peak Trading Preparation",
    "date": "2026-10-16T16:10:08+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T16:10:08+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "case",
@@ -5323,7 +5334,7 @@
    "url": "https://www.dynatrace.com/resources/inside-ajg-preparing-for-the-future-of-aidriven-observability-19985436/",
    "title": "Inside AJG: AI-Driven Observability Webinar",
    "date": "2026-10-16T08:41:11+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T08:41:11+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "case",
@@ -5337,7 +5348,7 @@
    "url": "https://www.dynatrace.com/gartner-magic-quadrant-for-digital-experience-monitoring/",
    "title": "Dynatrace named a Leader in the 2025 GartnerÂ® Magic Quadrantâ¢ for Digital Experience MonitoringÂ",
    "date": "2026-10-16T08:07:46+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-16T08:07:46+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -5533,7 +5544,7 @@
    "url": "https://www.dynatrace.com/news/blog/devin-oncall-and-dynatrace-bringing-runtime-intelligence-to-autonomous-incident-response/",
    "title": "Devin Oncall and Dynatrace: Bringing runtime intelligence to autonomous incident response",
    "date": "2026-10-15T21:58:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-15T21:58:00+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -5659,7 +5670,7 @@
    "url": "https://www.dynatrace.com/news/blog/dynatrace-release-radar-09-26/",
    "title": "Dynatrace Release Radar 09.26",
    "date": "2026-10-15T15:59:29+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-15T15:59:29+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -5743,7 +5754,7 @@
    "url": "https://www.dynatrace.com/news/blog/business-observability-a-strategic-imperative-for-financial-services/",
    "title": "Business Observability: A strategic imperative for financial services",
    "date": "2026-10-14T14:44:37+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-14T14:44:37+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "case",
@@ -5757,7 +5768,7 @@
    "url": "https://www.sumologic.com/blog/root-cause-agent-agentic-approach-to-observability",
    "title": "The Root Cause Agent: Bring an agentic approach to observability",
    "date": "2026-10-13T12:48:42+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-13T12:48:42+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -5771,7 +5782,7 @@
    "url": "https://www.sumologic.com/blog/dojoai-credits-flexible-ai-pricing",
    "title": "Introducing DojoAI Credits: Flexible, predictable AI pricing built for scale",
    "date": "2026-10-13T12:47:56+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-13T12:47:56+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -5827,7 +5838,7 @@
    "url": "https://newrelic.com/blog/observability/autonomous-operations-starts-with-knowing-what-matters",
    "title": "Autonomous Operations Starts with Knowing What Matters",
    "date": "2026-10-13T00:00:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-13T00:00:00+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "opinion",
@@ -5855,7 +5866,7 @@
    "url": "https://newrelic.com/blog/news/improving-developer-productivity-with-new-relic-ai",
    "title": "Improving developer productivity with New Relic AI",
    "date": "2026-10-13T00:00:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-13T00:00:00+00:00",
    "first_seen": "2026-10-20T02:31:19+00:00",
    "type": "news",
@@ -6216,34 +6227,6 @@
   },
   {
    "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/sumo-logic-ai-ml-apps-governance",
-   "title": "Balance AI innovation and governance with Sumo Logic AI and ML apps",
-   "date": "2026-10-03T00:59:51+00:00",
-   "kind": "updated",
-   "published": "2026-06-10T18:46:51+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "AI governance and LLM monitoring",
-   "search": "AI governance LLM monitoring compliance",
-   "why": "Positions Sumo Logic as thought leader in balancing AI innovation with enterprise security needs."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/blog/how-to-buy-your-first-siem",
-   "title": "So you’re buying your first SIEM… here’s how not to suck at it",
-   "date": "2026-10-03T00:59:39+00:00",
-   "kind": "updated",
-   "published": "2025-07-16T21:36:47+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "How to buy your first SIEM",
-   "search": "how to buy first SIEM solution",
-   "why": "Guides security buyers through SIEM selection to position Sumo Logic as knowledgeable partner."
-  },
-  {
-   "site": "Sumo Logic",
    "url": "https://www.sumologic.com/vs/qradar",
    "title": "Discover how Sumo Logic compares to QRadar | explore the Sumo Logic advantage",
    "date": "2026-10-03T00:54:27+00:00",
@@ -6426,48 +6409,6 @@
   },
   {
    "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/videos/customer-insights-rushmore",
-   "title": "Customer Insights: Rushmore",
-   "date": "2026-10-01T18:01:02+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Information security monitoring",
-   "search": "SIEM information security monitoring",
-   "why": "Demonstrates real-world security threat detection value versus competitive SIEM solutions."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/opentelemetry-report/",
-   "title": "OpenTelemetry: Challenges, priorities, adoption patterns, and solutions | Grafana Labs",
-   "date": "2026-10-01T14:22:22+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "OpenTelemetry adoption challenges solutions",
-   "search": "OpenTelemetry adoption challenges solutions",
-   "why": "Establishes thought leadership in observability standards and industry trends."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/byok-existing-deployments-elastic-cloud-hosted",
-   "title": "Bring your own key to existing Elastic Cloud deployments",
-   "date": "2026-10-01T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Bring your own key encryption",
-   "search": "elastic cloud bring your own key BYOK",
-   "why": "Announces new encryption feature for existing Elastic Cloud customers."
-  },
-  {
-   "site": "Sumo Logic",
    "url": "https://www.sumologic.com/blog/casb-vs-siem-saas-security",
    "title": "CASB vs. SIEM for SaaS security",
    "date": "2026-09-30T20:29:46+00:00",
@@ -6479,132 +6420,6 @@
    "topic": "CASB vs SIEM SaaS security",
    "search": "CASB vs SIEM for SaaS security",
    "why": "Educates buyers on security approaches before they know which solution fits their needs."
-  },
-  {
-   "site": "New Relic",
-   "url": "https://newrelic.com/blog/news/blogheadless-observability-autonomous-operations",
-   "title": "Headless Observability: The Next Evolution of Autonomous Operations",
-   "date": "2026-09-30T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-09-30T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Headless observability autonomous operations",
-   "search": "headless observability autonomous operations",
-   "why": "Positions New Relic as thought leader on emerging observability paradigm shift."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/blog/tempo-3-1-release-all-the-latest-features/",
-   "title": "Tempo 3.1 release: new features for Kafka, TraceQL metrics updates, trace redaction, and more | Grafana Labs",
-   "date": "2026-09-30T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-09-30T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Tempo 3.1 release features updates",
-   "search": "Tempo 3.1 release notes new features",
-   "why": "Keeps existing Tempo users informed of product improvements and new capabilities."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/elastic-partner-awards-2026",
-   "title": "Better together: Celebrating the 2026–2027 Elastic Partner Awards",
-   "date": "2026-09-30T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Elastic Partner Awards 2026",
-   "search": "Elastic Partner Awards 2026",
-   "why": "Celebrates partner ecosystem to strengthen loyalty and community engagement."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/banks-ai-agents-visibility",
-   "title": "When AI agents swarm, can banks keep up?",
-   "date": "2026-09-30T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "AI agents visibility monitoring banks",
-   "search": "AI agents monitoring observability banking",
-   "why": "Establishes thought leadership on emerging AI observability challenges in financial services."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/mumbai-forge-the-future-hackathon-2026",
-   "title": "Building production-ready AI in India",
-   "date": "2026-09-30T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "AI hackathon India production-ready",
-   "search": "Mumbai Forge Future hackathon 2026",
-   "why": "Builds brand awareness through sponsorship of AI hackathon event in India market."
-  },
-  {
-   "site": "New Relic",
-   "url": "https://newrelic.com/blog/observability/cut-carbon-cut-costs-achieve-esg-compliance-with-new-relic-cloud-cost-intelligence",
-   "title": "Cut Carbon, Cut Costs: New Relic Cloud Cost Intelligence",
-   "date": "2026-09-29T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-09-29T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "case",
-   "stage": "learning",
-   "topic": "Cloud cost intelligence sustainability ESG",
-   "search": "reduce cloud emissions ESG compliance",
-   "why": "Educates buyers on aligning cloud costs with sustainability and ESG regulatory requirements."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/elastic-cloud-serverless-now-available-azure-iowa",
-   "title": "Elastic Cloud Serverless: Another Azure region",
-   "date": "2026-09-29T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Elastic Cloud Serverless Azure region",
-   "search": "Elastic Cloud Serverless Azure Iowa",
-   "why": "Informs existing customers of new deployment region availability."
-  },
-  {
-   "site": "Elastic Observability",
-   "url": "https://www.elastic.co/observability/blog/devrel-newsletter-september-2026",
-   "title": "DevRel newsletter — September 2026",
-   "date": "2026-09-25T00:00:00+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "DevRel newsletter September 2026",
-   "search": "Elastic observability developer relations updates",
-   "why": "Shares product updates and community insights to keep developers engaged."
-  },
-  {
-   "site": "Sumo Logic",
-   "url": "https://www.sumologic.com/podcast/deterministic-by-design-why-ai-doesnt-get-to-freestyle-your-pipeline",
-   "title": "Deterministic by design: Why AI doesn't get to freestyle your pipeline",
-   "date": "2026-09-24T18:27:55+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "AI determinism data pipeline management",
-   "search": "AI data pipeline management best practices",
-   "why": "Establishes thought leadership on AI role in data pipelines and telemetry management."
   },
   {
    "site": "New Relic",
@@ -6733,20 +6548,6 @@
    "why": "Announces new Preflight product for monitoring AI developer assistants efficiently."
   },
   {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/blog/automatically-discover-and-remediate-root-causes-with-grafana-assistant-investigations/",
-   "title": "Automatically discover and remediate root causes with Grafana Assistant Investigations | Grafana Labs",
-   "date": "2026-06-09T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-06-09T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Grafana Assistant Investigations root cause",
-   "search": "Grafana Assistant Investigations root cause detection",
-   "why": "Showcases newly GA feature to existing Grafana customers seeking automation capabilities."
-  },
-  {
    "site": "New Relic",
    "url": "https://newrelic.com/blog/infrastructure-monitoring/kubernetes-monitoring-tools",
    "title": "Kubernetes Monitoring Tools: Essential Features & How to Choose the Right One",
@@ -6857,20 +6658,6 @@
    "topic": "Agentic AI in observability and production",
    "search": "agentic AI observability production engineering",
    "why": "Establishes Grafana as thought leader on emerging AI trend reshaping observability systems."
-  },
-  {
-   "site": "New Relic",
-   "url": "https://newrelic.com/blog/ai/beyond-the-black-box-next-gen-agentic-ai-monitoring",
-   "title": "Beyond the Black Box: Next-Gen AI Agent Monitoring",
-   "date": "2026-02-24T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-02-24T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "AI agent monitoring for observability",
-   "search": "AI agent monitoring observability platform",
-   "why": "Announces new AI Agent Monitoring feature; educates on agentic AI visibility challenges."
   },
   {
    "site": "Grafana Labs",
@@ -7039,20 +6826,6 @@
    "topic": "Grafana Assistant AI observability",
    "search": "Grafana Assistant AI incident investigation",
    "why": "Announces new GA feature and public preview to engage existing users."
-  },
-  {
-   "site": "Grafana Labs",
-   "url": "https://grafana.com/blog/grafana-labs-co-founder-woods-market-maturity-opentelemetry-and-ai-are-reshaping-observability/",
-   "title": "Grafana Labs Co-founder Woods: Market maturity, OpenTelemetry, and AI are reshaping observability | Grafana Labs",
-   "date": "2025-09-26T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2025-09-26T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:31:19+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "observability trends and AI impact",
-   "search": "observability market trends OpenTelemetry AI",
-   "why": "Establishes thought leadership on observability evolution and industry trends from company founder."
   },
   {
    "site": "Grafana Labs",
@@ -8181,6 +7954,54 @@
      "updated": 3,
      "removed": 5,
      "pages": 1568
+    }
+   }
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30T19:07:29+00:00",
+   "sites": {
+    "Datadog": {
+     "new": 22,
+     "updated": 1,
+     "removed": 0,
+     "pages": 2987
+    },
+    "New Relic": {
+     "new": 6,
+     "updated": 6,
+     "removed": 2,
+     "pages": 1318
+    },
+    "Dynatrace": {
+     "new": 20,
+     "updated": 16,
+     "removed": 2,
+     "pages": 3116
+    },
+    "Splunk": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Grafana Labs": {
+     "new": 1,
+     "updated": 13,
+     "removed": 2,
+     "pages": 2358
+    },
+    "Elastic Observability": {
+     "new": 5,
+     "updated": 0,
+     "removed": 27,
+     "pages": 45
+    },
+    "Sumo Logic": {
+     "new": 1,
+     "updated": 10,
+     "removed": 2,
+     "pages": 1567
     }
    }
   }

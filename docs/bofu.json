@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Cloud monitoring, observability, and application performance management (APM) software",
   "you": "Datadog",
-  "generated": "2026-11-23T18:06:28+00:00",
+  "generated": "2026-11-30T19:11:18+00:00",
   "state_updated": "2026-10-20T02:31:19+00:00",
   "repo": "nico497/Datadog"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Datadog",
-   "tracked": 3232,
-   "considered": 2967,
+   "tracked": 3254,
+   "considered": 2989,
    "own_pricing": "https://www.datadoghq.com/pricing/",
    "hubs": [
     "https://www.datadoghq.com/customers/"
@@ -49,15 +49,15 @@
   },
   {
    "name": "New Relic",
-   "tracked": 2668,
-   "considered": 1285,
+   "tracked": 2675,
+   "considered": 1290,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Dynatrace",
-   "tracked": 3865,
-   "considered": 3057,
+   "tracked": 3875,
+   "considered": 3066,
    "own_pricing": "https://www.dynatrace.com/pricing/",
    "hubs": [
     "https://www.dynatrace.com/customers/",
@@ -67,15 +67,15 @@
   },
   {
    "name": "Splunk",
-   "tracked": 1828,
+   "tracked": 1831,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Grafana Labs",
-   "tracked": 23260,
-   "considered": 2365,
+   "tracked": 23407,
+   "considered": 2366,
    "own_pricing": "https://grafana.com/pricing/",
    "hubs": [
     "https://grafana.com/compare/"
@@ -83,15 +83,15 @@
   },
   {
    "name": "Elastic Observability",
-   "tracked": 121,
-   "considered": 121,
+   "tracked": 126,
+   "considered": 126,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Sumo Logic",
-   "tracked": 1900,
-   "considered": 1312,
+   "tracked": 1901,
+   "considered": 1313,
    "own_pricing": "https://www.sumologic.com/pricing",
    "hubs": [
     "https://www.sumologic.com/customers",
@@ -118,8 +118,8 @@
   "Lightstep"
  ],
  "excluded": {
-  "templated pages": 25360,
-  "webinars, glossary, events and category pages": 350,
+  "templated pages": 25511,
+  "webinars, glossary, events and category pages": 351,
   "translated pages": 57
  },
  "pages": [
@@ -622,6 +622,13 @@
   },
   {
    "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/legalandgeneral/",
+   "path": "/case-studies/legalandgeneral",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
    "url": "https://www.datadoghq.com/case-studies/legalzoom/",
    "path": "/case-studies/legalzoom",
    "type": "case",
@@ -820,6 +827,13 @@
    "site": "Datadog",
    "url": "https://www.datadoghq.com/case-studies/salling-group/",
    "path": "/case-studies/salling-group",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/salling-group-security/",
+   "path": "/case-studies/salling-group-security",
    "type": "case",
    "targets": []
   },
