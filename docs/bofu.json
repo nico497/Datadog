@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Cloud monitoring, observability, and application performance management (APM) software",
   "you": "Datadog",
-  "generated": "2026-11-30T19:11:18+00:00",
+  "generated": "2026-12-15T01:39:17+00:00",
   "state_updated": "2026-10-20T02:31:19+00:00",
   "repo": "nico497/Datadog"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Datadog",
-   "tracked": 3254,
-   "considered": 2989,
+   "tracked": 3357,
+   "considered": 2955,
    "own_pricing": "https://www.datadoghq.com/pricing/",
    "hubs": [
     "https://www.datadoghq.com/customers/"
@@ -49,15 +49,15 @@
   },
   {
    "name": "New Relic",
-   "tracked": 2675,
-   "considered": 1290,
+   "tracked": 2758,
+   "considered": 1305,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Dynatrace",
-   "tracked": 3875,
-   "considered": 3066,
+   "tracked": 3973,
+   "considered": 3146,
    "own_pricing": "https://www.dynatrace.com/pricing/",
    "hubs": [
     "https://www.dynatrace.com/customers/",
@@ -67,15 +67,15 @@
   },
   {
    "name": "Splunk",
-   "tracked": 1831,
+   "tracked": 1851,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Grafana Labs",
-   "tracked": 23407,
-   "considered": 2366,
+   "tracked": 24104,
+   "considered": 2378,
    "own_pricing": "https://grafana.com/pricing/",
    "hubs": [
     "https://grafana.com/compare/"
@@ -83,14 +83,14 @@
   },
   {
    "name": "Elastic Observability",
-   "tracked": 126,
-   "considered": 126,
+   "tracked": 134,
+   "considered": 134,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Sumo Logic",
-   "tracked": 1901,
+   "tracked": 1903,
    "considered": 1313,
    "own_pricing": "https://www.sumologic.com/pricing",
    "hubs": [
@@ -118,9 +118,9 @@
   "Lightstep"
  ],
  "excluded": {
-  "templated pages": 25511,
-  "webinars, glossary, events and category pages": 351,
-  "translated pages": 57
+  "templated pages": 26426,
+  "webinars, glossary, events and category pages": 353,
+  "translated pages": 70
  },
  "pages": [
   {
@@ -377,6 +377,20 @@
   },
   {
    "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/cj-olive-young/",
+   "path": "/case-studies/cj-olive-young",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/cj-olivenetworks/",
+   "path": "/case-studies/cj-olivenetworks",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
    "url": "https://www.datadoghq.com/case-studies/cleo-health/",
    "path": "/case-studies/cleo-health",
    "type": "case",
@@ -491,6 +505,13 @@
    "site": "Datadog",
    "url": "https://www.datadoghq.com/case-studies/fieldex/",
    "path": "/case-studies/fieldex",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/figma/",
+   "path": "/case-studies/figma",
    "type": "case",
    "targets": []
   },
@@ -862,6 +883,13 @@
    "site": "Datadog",
    "url": "https://www.datadoghq.com/case-studies/simplereach-nativo/",
    "path": "/case-studies/simplereach-nativo",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Datadog",
+   "url": "https://www.datadoghq.com/case-studies/sk-broadband/",
+   "path": "/case-studies/sk-broadband",
    "type": "case",
    "targets": []
   },
@@ -1775,6 +1803,20 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/al-rajhi-takaful/",
+   "path": "/cn/customers/al-rajhi-takaful",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/american-airlines/",
+   "path": "/cn/customers/american-airlines",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/cn/customers/bmo/",
    "path": "/cn/customers/bmo",
    "type": "case",
@@ -1789,8 +1831,22 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/careem/",
+   "path": "/cn/customers/careem",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/cn/customers/cdl/",
    "path": "/cn/customers/cdl",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/cimb/",
+   "path": "/cn/customers/cimb",
    "type": "case",
    "targets": []
   },
@@ -1803,6 +1859,13 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/federated-mutual-insurance-company/",
+   "path": "/cn/customers/federated-mutual-insurance-company",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/cn/customers/how-agos-accelerates-customer-centric-innovation/",
    "path": "/cn/customers/how-agos-accelerates-customer-centric-innovation",
    "type": "case",
@@ -1810,8 +1873,43 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/macquarie-bank/",
+   "path": "/cn/customers/macquarie-bank",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/marks-spencer/",
+   "path": "/cn/customers/marks-spencer",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/mizuho-securities-asia-limited/",
+   "path": "/cn/customers/mizuho-securities-asia-limited",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/queen-mary-university-of-london/",
+   "path": "/cn/customers/queen-mary-university-of-london",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/cn/customers/skyworks/",
    "path": "/cn/customers/skyworks",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/cn/customers/united-airlines/",
+   "path": "/cn/customers/united-airlines",
    "type": "case",
    "targets": []
   },
@@ -2671,6 +2769,20 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/al-rajhi-takaful/",
+   "path": "/tw/customers/al-rajhi-takaful",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/american-airlines/",
+   "path": "/tw/customers/american-airlines",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/tw/customers/bmo/",
    "path": "/tw/customers/bmo",
    "type": "case",
@@ -2685,6 +2797,13 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/careem/",
+   "path": "/tw/customers/careem",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/tw/customers/cdl/",
    "path": "/tw/customers/cdl",
    "type": "case",
@@ -2692,8 +2811,22 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/cimb/",
+   "path": "/tw/customers/cimb",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/tw/customers/coca-cola-hellenic-beverage-company/",
    "path": "/tw/customers/coca-cola-hellenic-beverage-company",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/federated-mutual-insurance-company/",
+   "path": "/tw/customers/federated-mutual-insurance-company",
    "type": "case",
    "targets": []
   },
@@ -2720,6 +2853,34 @@
   },
   {
    "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/macquarie-bank/",
+   "path": "/tw/customers/macquarie-bank",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/marks-spencer/",
+   "path": "/tw/customers/marks-spencer",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/mizuho-securities-asia-limited/",
+   "path": "/tw/customers/mizuho-securities-asia-limited",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/queen-mary-university-of-london/",
+   "path": "/tw/customers/queen-mary-university-of-london",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
    "url": "https://www.dynatrace.com/tw/customers/skyworks/",
    "path": "/tw/customers/skyworks",
    "type": "case",
@@ -2729,6 +2890,13 @@
    "site": "Dynatrace",
    "url": "https://www.dynatrace.com/tw/customers/td-bank/",
    "path": "/tw/customers/td-bank",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Dynatrace",
+   "url": "https://www.dynatrace.com/tw/customers/united-airlines/",
+   "path": "/tw/customers/united-airlines",
    "type": "case",
    "targets": []
   },
