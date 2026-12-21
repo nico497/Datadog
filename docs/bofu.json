@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Cloud monitoring, observability, and application performance management (APM) software",
   "you": "Datadog",
-  "generated": "2026-12-15T01:39:17+00:00",
+  "generated": "2026-12-21T15:17:31+00:00",
   "state_updated": "2026-10-20T02:31:19+00:00",
   "repo": "nico497/Datadog"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Datadog",
-   "tracked": 3357,
-   "considered": 2955,
+   "tracked": 3373,
+   "considered": 2968,
    "own_pricing": "https://www.datadoghq.com/pricing/",
    "hubs": [
     "https://www.datadoghq.com/customers/"
@@ -49,15 +49,15 @@
   },
   {
    "name": "New Relic",
-   "tracked": 2758,
-   "considered": 1305,
+   "tracked": 2767,
+   "considered": 1312,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Dynatrace",
-   "tracked": 3973,
-   "considered": 3146,
+   "tracked": 4013,
+   "considered": 3183,
    "own_pricing": "https://www.dynatrace.com/pricing/",
    "hubs": [
     "https://www.dynatrace.com/customers/",
@@ -67,15 +67,15 @@
   },
   {
    "name": "Splunk",
-   "tracked": 1851,
+   "tracked": 1856,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Grafana Labs",
-   "tracked": 24104,
-   "considered": 2378,
+   "tracked": 24271,
+   "considered": 2394,
    "own_pricing": "https://grafana.com/pricing/",
    "hubs": [
     "https://grafana.com/compare/"
@@ -83,8 +83,8 @@
   },
   {
    "name": "Elastic Observability",
-   "tracked": 134,
-   "considered": 134,
+   "tracked": 137,
+   "considered": 137,
    "own_pricing": null,
    "hubs": []
   },
@@ -118,8 +118,8 @@
   "Lightstep"
  ],
  "excluded": {
-  "templated pages": 26426,
-  "webinars, glossary, events and category pages": 353,
+  "templated pages": 26589,
+  "webinars, glossary, events and category pages": 354,
   "translated pages": 70
  },
  "pages": [
@@ -1255,6 +1255,13 @@
   },
   {
    "site": "New Relic",
+   "url": "https://newrelic.com/customers/capcom-cs",
+   "path": "/customers/capcom-cs",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "New Relic",
    "url": "https://newrelic.com/customers/capillary-technologies",
    "path": "/customers/capillary-technologies",
    "type": "case",
@@ -1444,6 +1451,13 @@
   },
   {
    "site": "New Relic",
+   "url": "https://newrelic.com/customers/mitsubishi-ufj-esmart-securities",
+   "path": "/customers/mitsubishi-ufj-esmart-securities",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "New Relic",
    "url": "https://newrelic.com/customers/morningstar",
    "path": "/customers/morningstar",
    "type": "case",
@@ -1493,6 +1507,13 @@
   },
   {
    "site": "New Relic",
+   "url": "https://newrelic.com/customers/panasonic",
+   "path": "/customers/panasonic",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "New Relic",
    "url": "https://newrelic.com/customers/pharmacy2u",
    "path": "/customers/pharmacy2u",
    "type": "case",
@@ -1502,6 +1523,13 @@
    "site": "New Relic",
    "url": "https://newrelic.com/customers/picpay",
    "path": "/customers/picpay",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "New Relic",
+   "url": "https://newrelic.com/customers/rakuten-bank",
+   "path": "/customers/rakuten-bank",
    "type": "case",
    "targets": []
   },
